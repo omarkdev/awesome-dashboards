@@ -33,6 +33,7 @@ Material Design Lite Google | [google/material-design-lite](https://github.com/g
 Matrix Admin | [Matrix Admin - is a responsive admin template](https://www.wrappixel.com/) | _bootstrap_ _Angular_ _React_ _Vuejs_ _UI-Kits_
 Metis | [puikinsh/Bootstrap-Admin-Template](https://github.com/puikinsh/Bootstrap-Admin-Template) | _bootstrap_ _Jquery_ _LESS_
 Minimum | [akivaron/miminium](https://github.com/akivaron/miminium)| _bootstrap_ _bootstrap3_ 
+Nexus Control Center | [monsonfab/nexus-control-center](https://github.com/monsonfab/nexus-control-center) | _HTML_ _JavaScript_ _single-file_ _sci-fi_ _simulated-data_
 NG2-Admin Angular | [akveo/ng2-admin](https://github.com/akveo/ngx-admin) | _bootstrap_ _bootstrap4_ _SCSS_ _Typescript_  _Angular9_ _Neular_ _eva-design-system_
 Rdash-angular | [rdash/rdash-angular](https://github.com/invertase/rdash-angular) | _Angularjs_ _ui-bootstrap_ _ui-router_ _ngCookies_
 React-admin | [marmelab/react-admin](https://github.com/marmelab/react-admin) | _ES6_ _React_ _material-design_ _redux_
