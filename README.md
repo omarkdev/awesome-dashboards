@@ -36,6 +36,7 @@ Minimum | [akivaron/miminium](https://github.com/akivaron/miminium)| _bootstrap_
 NG2-Admin Angular | [akveo/ng2-admin](https://github.com/akveo/ngx-admin) | _bootstrap_ _bootstrap4_ _SCSS_ _Typescript_  _Angular9_ _Neular_ _eva-design-system_
 Rdash-angular | [rdash/rdash-angular](https://github.com/invertase/rdash-angular) | _Angularjs_ _ui-bootstrap_ _ui-router_ _ngCookies_
 React-admin | [marmelab/react-admin](https://github.com/marmelab/react-admin) | _ES6_ _React_ _material-design_ _redux_
+Snow UI Admin Starter | [holakirr/snow-ui](https://github.com/holakirr/snow-ui) · [Demo](https://snow-ui.holakirr.com/?path=/docs/guides-admin-starter--docs) | _React_ _TypeScript_ _MIT_
 Startbootstrap-sb-admin-2 | [blackrockDigital/startbootstrap-sb-admin-2](https://github.com/BlackrockDigital/startbootstrap-sb-admin-2) | _bootstrap_ _bootstrap3_ _SCSS_ _CSS_ 
 Tabler | [tabler/tabler](https://github.com/tabler/tabler) | _bootstrap_ _bootstrap4_ _ui-kit_
 Vue Paper Dashboard | [cristijora/vue-paper-dashboard](https://github.com/cristijora/vue-paper-dashboard) | _vuejs_
